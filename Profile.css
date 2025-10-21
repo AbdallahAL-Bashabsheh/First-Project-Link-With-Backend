@@ -1,0 +1,77 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+}
+
+.background{
+    background-image: url("./fantisy-city.png");
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card{
+    background-color: rgba(255, 255, 255, 0.0); 
+    backdrop-filter: blur(10px);                 
+    -webkit-backdrop-filter: blur(10px);         
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 500px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.Profile-pic{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    object-fit: cover;
+}
+
+.buttons{
+    display: flex;
+    gap: 230px;
+}
+
+.btn-edit{
+    background-color: transparent;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.7s ease;
+    font-size: 15px;
+}
+
+.btn-edit:hover{
+    background-color: #007bff;
+    transform: scale(1.1);
+}
+
+.card h1{
+    color: #fff;
+    font-size: 30px;
+}
+
+.card h1 span{
+    color: #fff;
+    font-size: 30px;
+}

@@ -1,0 +1,269 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Cairo', sans-serif;
+    margin: 0;
+}
+
+.background{
+    background-image: url("./fantisy-city.png");
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+}
+
+nav{
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    gap: 350px;
+    padding-top: 15px;
+}
+
+.logo  h1{
+    color: #FFFFFF;
+}
+
+.menu ul {
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+    font-size: 21px;
+}
+
+.menu ul a{
+    text-decoration: none;
+    color: #FFFFFF;
+    transition: background-color 0.3s ease , transform 0.7s ease;
+}
+
+a{
+    display: inline-block;
+    transition: background-color 0.3s ease , transform 0.7s ease;
+}
+
+.menu ul a:hover{
+    text-decoration: underline;
+}
+
+a:hover{
+    transform: scale(1.1);
+}
+
+.btns{
+    display: flex;
+    gap: 50px;
+}
+
+.btn-regis{
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn-regis:hover{
+    transform: scale(1.05);
+    background: rgba(59,130, 246, 0.3);
+    box-shadow: 0 0 20px rgba(59,130, 246, 0.5);
+}
+
+.btn-regis:active{
+    transform: scale(0.97);
+    box-shadow: 0 0 10px rgba(59,130, 246, 0.3);
+}
+
+.ask-account{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.ask-account h2{
+    color: #FFFFFF;
+    font-size:medium;
+}
+
+.ask-account a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.ask-account a:hover{
+    text-decoration: underline;
+    color: #60A5FA;
+}
+
+.note{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.note h1{
+    color: #FFFFFF;
+}
+
+.form1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+    position: relative;
+}
+
+.form1 input{
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.form1 i{
+    position: absolute;
+    left: 590px;
+    top: 70%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+#another-1{
+    position: absolute;
+    left: 785px;
+    top: 70%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+.form2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+    position: relative;
+}
+
+.form2 input{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left: 35px;
+    padding-right: 180px;
+}
+#another-2{
+    position: absolute;
+    transform: translateY(-50%);
+    top: 70%;
+    left: 585px;
+    color: #aaa;
+}
+
+.form3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+    position: relative;
+}
+
+.form3 input{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left: 35px;
+    padding-right: 180px;
+}
+
+#another-3{
+    position: absolute;
+    transform: translateY(-50%);
+    top: 70%;
+    left: 585px;
+    color: #aaa;
+}
+
+.form4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.form4 button{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left: 155px;
+    padding-right: 155px;
+    background-color: rgba(255, 255, 255, 0.6);
+    color: black;
+    font-size: large;
+    transition: all 0.3s ease;
+}
+
+.form4 button:hover{
+    transform: scale(1.1);
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 1);
+}
+
+.form4 button:active{
+    transform: scale(0.97);
+    box-shadow: 0 0 10px rgba(59,130, 246, 0.3);
+}
+
+.form5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    gap: 150px;
+    font-size: 13px;
+}
+
+.form5-left{
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    color: #FFFFFF;
+}
+
+.form5-left input{
+    right: 85px;
+    accent-color: #60A5FA;
+    cursor: pointer;
+}
+
+.form5-left label{
+    cursor: pointer;
+}
+
+.form5-right a{
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.form5-right a:hover{
+    text-decoration: underline;
+}
